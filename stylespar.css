@@ -1,0 +1,134 @@
+/* Centraliza um pouco acima da metade da página */
+html,
+body {
+    height: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    justify-items: center;
+    /* centro horizontal */
+    align-content: start;
+    /* empurra para cima */
+    padding-top: 8vh;
+    /* ajuste fino da distância do topo */
+    background: #f2f2f2;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+/* Caixa principal */
+.card {
+    width: min(92vw, 520px);
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px 22px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .08);
+}
+
+.card h2 {
+    margin: 0 0 12px 0;
+    font-size: 20px;
+}
+
+/* Formulário */
+.form {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 10px;
+    align-items: center;
+    margin: 12px 0 10px;
+}
+
+.form label {
+    grid-column: 1 / -1;
+    margin-bottom: -4px;
+}
+
+#max {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+}
+
+/* Botões */
+.btn {
+    display: inline-block;
+    padding: 9px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #10B981;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #0e9f73;
+}
+
+.btn-limpar {
+    background: #6b7280;
+}
+
+.btn-limpar:hover {
+    background: #575e6a;
+}
+
+/* Mensagens */
+.alerta {
+    margin: 10px 0;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.erro {
+    background: #fde2e2;
+    color: #8a1f1f;
+    border: 1px solid #f5c2c2;
+}
+
+/* Resumo */
+.resumo {
+    margin: 6px 0 10px;
+}
+
+/* Lista estilizada com cores alternadas */
+.lista-pares {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.lista-pares li {
+    padding: 10px 12px;
+    border-bottom: 1px solid #eef0f2;
+}
+
+/* Alternância de cores */
+.lista-pares li:nth-child(odd) {
+    background: #ffffff;
+}
+
+.lista-pares li:nth-child(even) {
+    background: #f7fafc;
+}
+
+/* Remove a linha do último item */
+.lista-pares li:last-child {
+    border-bottom: none;
+}
